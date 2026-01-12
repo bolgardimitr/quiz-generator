@@ -1,0 +1,192 @@
+import { Quiz } from '../types'
+
+/**
+ * Квиз "Кто ты из Minecraft?"
+ */
+export const minecraftQuiz: Quiz = {
+  id: 'minecraft',
+  title: 'Кто ты из Minecraft?',
+  subtitle: 'Узнай какой моб или персонаж тебе ближе!',
+  emoji: '⛏️',
+  coverImage: '⛏️',
+  backgroundColor: '#5D8C3E',
+  accentColor: '#8B5A2B',
+  shareHashtag: '#MinecraftQuiz',
+  
+  characters: [
+    {
+      id: 'steve',
+      name: 'Стив',
+      description: 'Ты настоящий исследователь и первопроходец! Тебя не пугают трудности, ты всегда готов к новым приключениям и умеешь находить выход из любой ситуации.',
+      traits: ['Храбрый', 'Исследователь', 'Выносливый', 'Находчивый'],
+      emoji: '👨',
+      image: '👨',
+      color: '#4A7C2A',
+      quote: 'Каждый новый день — это новое приключение!',
+    },
+    {
+      id: 'alex',
+      name: 'Алекс',
+      description: 'Ты творческая личность с богатым воображением! Строишь невероятные вещи и превращаешь обычное в необычное.',
+      traits: ['Творческий', 'Строитель', 'Изобретательный', 'Оптимист'],
+      emoji: '👩‍🦰',
+      image: '👩‍🦰',
+      color: '#E07020',
+      quote: 'Нет границ для воображения!',
+    },
+    {
+      id: 'creeper',
+      name: 'Крипер',
+      description: 'Ты тихий и незаметный, но умеешь удивлять! Появляешься неожиданно и производишь взрывное впечатление.',
+      traits: ['Тихий', 'Внезапный', 'Загадочный', 'Яркий'],
+      emoji: '💚',
+      image: '💚',
+      color: '#50C878',
+      quote: 'Ссссс... Сюрприз!',
+    },
+    {
+      id: 'enderman',
+      name: 'Эндермен',
+      description: 'Ты загадочный одиночка, который видит мир иначе. Ценишь личное пространство и обладаешь уникальными способностями.',
+      traits: ['Загадочный', 'Одиночка', 'Наблюдательный', 'Особенный'],
+      emoji: '🟣',
+      image: '🟣',
+      color: '#800080',
+      quote: 'Не смотри мне в глаза... Или смотри.',
+    },
+    {
+      id: 'wolf',
+      name: 'Волк',
+      description: 'Ты верный друг и надёжный защитник! Всегда рядом с теми, кого любишь, и готов защищать их до конца.',
+      traits: ['Верный', 'Защитник', 'Дружелюбный', 'Храбрый'],
+      emoji: '🐺',
+      image: '🐺',
+      color: '#A0A0A0',
+      quote: 'Друзья — моя стая!',
+    },
+  ],
+
+  questions: [
+    {
+      id: 'q1',
+      text: 'Ты попал в новый мир Minecraft. Что делаешь первым?',
+      emoji: '🌍',
+      answers: [
+        { id: 'a1', text: 'Рублю деревья и строю дом', emoji: '🌳', points: { steve: 2, alex: 1 } },
+        { id: 'a2', text: 'Исследую территорию вокруг', emoji: '🗺️', points: { steve: 3, enderman: 1 } },
+        { id: 'a3', text: 'Ищу красивое место для базы', emoji: '🎨', points: { alex: 3, wolf: 1 } },
+        { id: 'a4', text: 'Наблюдаю и изучаю мобов', emoji: '👀', points: { enderman: 2, creeper: 2 } },
+        { id: 'a5', text: 'Ищу волка чтобы приручить', emoji: '🐕', points: { wolf: 3 } },
+      ],
+    },
+    {
+      id: 'q2',
+      text: 'Твоё любимое занятие в выходной?',
+      emoji: '🎉',
+      answers: [
+        { id: 'a1', text: 'Гулять и изучать новые места', emoji: '🚶', points: { steve: 3, enderman: 1 } },
+        { id: 'a2', text: 'Рисовать, мастерить, творить', emoji: '🎨', points: { alex: 3 } },
+        { id: 'a3', text: 'Тихо сидеть дома одному', emoji: '🏠', points: { creeper: 2, enderman: 2 } },
+        { id: 'a4', text: 'Играть с друзьями', emoji: '🎮', points: { wolf: 3, steve: 1 } },
+        { id: 'a5', text: 'Устроить вечеринку-сюрприз', emoji: '🎊', points: { creeper: 3 } },
+      ],
+    },
+    {
+      id: 'q3',
+      text: 'Как ты реагируешь на проблемы?',
+      emoji: '😰',
+      answers: [
+        { id: 'a1', text: 'Сразу бросаюсь решать!', emoji: '💪', points: { steve: 3, wolf: 1 } },
+        { id: 'a2', text: 'Придумываю креативное решение', emoji: '💡', points: { alex: 3 } },
+        { id: 'a3', text: 'Жду и наблюдаю', emoji: '👁️', points: { enderman: 3 } },
+        { id: 'a4', text: 'Делаю что-то неожиданное', emoji: '💥', points: { creeper: 3 } },
+        { id: 'a5', text: 'Зову друзей на помощь', emoji: '📞', points: { wolf: 3 } },
+      ],
+    },
+    {
+      id: 'q4',
+      text: 'Какой твой любимый цвет?',
+      emoji: '🌈',
+      answers: [
+        { id: 'a1', text: 'Синий', emoji: '🔵', points: { steve: 2, enderman: 1 } },
+        { id: 'a2', text: 'Оранжевый или жёлтый', emoji: '🟠', points: { alex: 3 } },
+        { id: 'a3', text: 'Зелёный', emoji: '🟢', points: { creeper: 3, wolf: 1 } },
+        { id: 'a4', text: 'Фиолетовый или чёрный', emoji: '🟣', points: { enderman: 3 } },
+        { id: 'a5', text: 'Серый или белый', emoji: '⚪', points: { wolf: 3 } },
+      ],
+    },
+    {
+      id: 'q5',
+      text: 'Что важнее: друзья или приключения?',
+      emoji: '❤️',
+      answers: [
+        { id: 'a1', text: 'Приключения — это моя жизнь!', emoji: '🏔️', points: { steve: 3, enderman: 1 } },
+        { id: 'a2', text: 'Друзья, но и творчество важно', emoji: '🎭', points: { alex: 2, wolf: 1 } },
+        { id: 'a3', text: 'Мне хорошо и одному', emoji: '🌙', points: { enderman: 3, creeper: 1 } },
+        { id: 'a4', text: 'Друзья — всё!', emoji: '👨‍👩‍👧‍👦', points: { wolf: 3 } },
+        { id: 'a5', text: 'Люблю удивлять людей', emoji: '✨', points: { creeper: 3 } },
+      ],
+    },
+    {
+      id: 'q6',
+      text: 'Как ты ведёшь себя в новой компании?',
+      emoji: '👥',
+      answers: [
+        { id: 'a1', text: 'Сразу знакомлюсь со всеми', emoji: '🤝', points: { steve: 2, wolf: 2 } },
+        { id: 'a2', text: 'Показываю свои таланты', emoji: '⭐', points: { alex: 3 } },
+        { id: 'a3', text: 'Стою в сторонке и наблюдаю', emoji: '🕵️', points: { enderman: 3, creeper: 1 } },
+        { id: 'a4', text: 'Делаю что-то необычное', emoji: '🎪', points: { creeper: 3 } },
+        { id: 'a5', text: 'Нахожу одного друга и держусь рядом', emoji: '🐕‍🦺', points: { wolf: 3 } },
+      ],
+    },
+    {
+      id: 'q7',
+      text: 'Твоя суперсила?',
+      emoji: '🦸',
+      answers: [
+        { id: 'a1', text: 'Невероятная выносливость', emoji: '🏃', points: { steve: 3 } },
+        { id: 'a2', text: 'Безграничная фантазия', emoji: '🌟', points: { alex: 3 } },
+        { id: 'a3', text: 'Телепортация', emoji: '🌀', points: { enderman: 3 } },
+        { id: 'a4', text: 'Взрывная сила', emoji: '💣', points: { creeper: 3 } },
+        { id: 'a5', text: 'Верность и защита', emoji: '🛡️', points: { wolf: 3 } },
+      ],
+    },
+    {
+      id: 'q8',
+      text: 'Что тебя пугает?',
+      emoji: '😱',
+      answers: [
+        { id: 'a1', text: 'Ничего! Я храбрый!', emoji: '💪', points: { steve: 3, wolf: 1 } },
+        { id: 'a2', text: 'Скучная рутина', emoji: '😴', points: { alex: 3 } },
+        { id: 'a3', text: 'Когда на меня пристально смотрят', emoji: '👁️', points: { enderman: 3 } },
+        { id: 'a4', text: 'Вода', emoji: '💧', points: { creeper: 2, enderman: 2 } },
+        { id: 'a5', text: 'Одиночество', emoji: '🚶', points: { wolf: 3 } },
+      ],
+    },
+    {
+      id: 'q9',
+      text: 'Как ты отдыхаешь?',
+      emoji: '😌',
+      answers: [
+        { id: 'a1', text: 'Планирую следующее путешествие', emoji: '🗺️', points: { steve: 3 } },
+        { id: 'a2', text: 'Занимаюсь хобби', emoji: '🎨', points: { alex: 3 } },
+        { id: 'a3', text: 'Смотрю в окно и думаю', emoji: '🌌', points: { enderman: 3 } },
+        { id: 'a4', text: 'Готовлю сюрприз для кого-то', emoji: '🎁', points: { creeper: 3 } },
+        { id: 'a5', text: 'Обнимаюсь с близкими', emoji: '🤗', points: { wolf: 3 } },
+      ],
+    },
+    {
+      id: 'q10',
+      text: 'Твой девиз?',
+      emoji: '📜',
+      answers: [
+        { id: 'a1', text: 'Вперёд к приключениям!', emoji: '🚀', points: { steve: 3 } },
+        { id: 'a2', text: 'Создавай и вдохновляй!', emoji: '🌈', points: { alex: 3 } },
+        { id: 'a3', text: 'Будь загадкой', emoji: '🔮', points: { enderman: 3 } },
+        { id: 'a4', text: 'Удивляй мир!', emoji: '💫', points: { creeper: 3 } },
+        { id: 'a5', text: 'Вместе мы сила!', emoji: '🤝', points: { wolf: 3 } },
+      ],
+    },
+  ],
+}
+

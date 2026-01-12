@@ -1,0 +1,192 @@
+import { Quiz } from '../types'
+
+/**
+ * Квиз "Кто ты из Roblox?"
+ */
+export const robloxQuiz: Quiz = {
+  id: 'roblox',
+  title: 'Кто ты из Roblox?',
+  subtitle: 'Узнай свой игровой архетип!',
+  emoji: '🎮',
+  coverImage: '🎮',
+  backgroundColor: '#E2231A',
+  accentColor: '#1A1A1A',
+  shareHashtag: '#RobloxQuiz',
+  
+  characters: [
+    {
+      id: 'builderman',
+      name: 'Builderman',
+      description: 'Ты прирождённый создатель и лидер! Любишь строить, управлять и вдохновлять других на великие дела.',
+      traits: ['Создатель', 'Лидер', 'Визионер', 'Трудолюбивый'],
+      emoji: '👷',
+      image: '👷',
+      color: '#2C5F2D',
+      quote: 'Построй мир своей мечты!',
+    },
+    {
+      id: 'noob',
+      name: 'Noob',
+      description: 'Ты весёлый и беззаботный! Не боишься пробовать новое и ошибаться. Твой оптимизм заражает всех вокруг.',
+      traits: ['Весёлый', 'Беззаботный', 'Открытый', 'Оптимист'],
+      emoji: '😊',
+      image: '😊',
+      color: '#FFD700',
+      quote: 'Главное — веселиться!',
+    },
+    {
+      id: 'bacon',
+      name: 'Bacon Hair',
+      description: 'Ты простой и дружелюбный! Легко находишь общий язык с каждым и ценишь простые радости.',
+      traits: ['Дружелюбный', 'Простой', 'Добрый', 'Общительный'],
+      emoji: '🥓',
+      image: '🥓',
+      color: '#CD853F',
+      quote: 'Друг — это лучшее, что есть!',
+    },
+    {
+      id: 'guest',
+      name: 'Guest',
+      description: 'Ты загадочный наблюдатель! Предпочитаешь оставаться в тени, но видишь и замечаешь всё.',
+      traits: ['Загадочный', 'Наблюдатель', 'Тихий', 'Внимательный'],
+      emoji: '👤',
+      image: '👤',
+      color: '#808080',
+      quote: 'Молчание — золото.',
+    },
+    {
+      id: 'pro',
+      name: 'Pro Player',
+      description: 'Ты целеустремлённый профессионал! Всегда стремишься к победе и совершенству во всём.',
+      traits: ['Целеустремлённый', 'Профи', 'Конкурентный', 'Упорный'],
+      emoji: '🏆',
+      image: '🏆',
+      color: '#4169E1',
+      quote: 'Победа — это образ жизни!',
+    },
+  ],
+
+  questions: [
+    {
+      id: 'q1',
+      text: 'Ты заходишь в новую игру на Roblox. Твои действия?',
+      emoji: '🎮',
+      answers: [
+        { id: 'a1', text: 'Изучаю как всё устроено, хочу создать своё', emoji: '🏗️', points: { builderman: 3 } },
+        { id: 'a2', text: 'Бегаю везде, нажимаю все кнопки', emoji: '😊', points: { noob: 3 } },
+        { id: 'a3', text: 'Ищу других игроков пообщаться', emoji: '👋', points: { bacon: 3 } },
+        { id: 'a4', text: 'Наблюдаю как играют другие', emoji: '👁️', points: { guest: 3 } },
+        { id: 'a5', text: 'Сразу иду выполнять задания', emoji: '🏆', points: { pro: 3 } },
+      ],
+    },
+    {
+      id: 'q2',
+      text: 'Какой твой любимый тип игр?',
+      emoji: '🕹️',
+      answers: [
+        { id: 'a1', text: 'Творческие — строить и создавать', emoji: '🏰', points: { builderman: 3 } },
+        { id: 'a2', text: 'Весёлые и хаотичные', emoji: '🎪', points: { noob: 3 } },
+        { id: 'a3', text: 'Ролевые — с общением', emoji: '🎭', points: { bacon: 3 } },
+        { id: 'a4', text: 'Симуляторы — наблюдать и изучать', emoji: '🔬', points: { guest: 3 } },
+        { id: 'a5', text: 'Соревновательные — побеждать!', emoji: '⚔️', points: { pro: 3 } },
+      ],
+    },
+    {
+      id: 'q3',
+      text: 'Ты получил Robux! На что потратишь?',
+      emoji: '💎',
+      answers: [
+        { id: 'a1', text: 'На инструменты для создания', emoji: '🛠️', points: { builderman: 3 } },
+        { id: 'a2', text: 'На что-нибудь прикольное и смешное', emoji: '🤪', points: { noob: 3 } },
+        { id: 'a3', text: 'На подарки друзьям', emoji: '🎁', points: { bacon: 3 } },
+        { id: 'a4', text: 'Пока сохраню, подумаю', emoji: '🤔', points: { guest: 3 } },
+        { id: 'a5', text: 'На лучшее снаряжение', emoji: '⚡', points: { pro: 3 } },
+      ],
+    },
+    {
+      id: 'q4',
+      text: 'Как ты относишься к новичкам?',
+      emoji: '🆕',
+      answers: [
+        { id: 'a1', text: 'Могу научить их создавать', emoji: '📚', points: { builderman: 3 } },
+        { id: 'a2', text: 'Мы будем вместе веселиться!', emoji: '🎉', points: { noob: 3 } },
+        { id: 'a3', text: 'Помогу им освоиться', emoji: '🤝', points: { bacon: 3 } },
+        { id: 'a4', text: 'Понаблюдаю издалека', emoji: '👀', points: { guest: 3 } },
+        { id: 'a5', text: 'Покажу как побеждать', emoji: '🎯', points: { pro: 3 } },
+      ],
+    },
+    {
+      id: 'q5',
+      text: 'Что тебе нравится больше всего в играх?',
+      emoji: '❤️',
+      answers: [
+        { id: 'a1', text: 'Создавать что-то своё', emoji: '✨', points: { builderman: 3 } },
+        { id: 'a2', text: 'Смеяться и развлекаться', emoji: '😂', points: { noob: 3 } },
+        { id: 'a3', text: 'Общаться с друзьями', emoji: '💬', points: { bacon: 3 } },
+        { id: 'a4', text: 'Изучать механики', emoji: '🔍', points: { guest: 3 } },
+        { id: 'a5', text: 'Побеждать и быть лучшим', emoji: '🥇', points: { pro: 3 } },
+      ],
+    },
+    {
+      id: 'q6',
+      text: 'Ты проиграл в игре. Твоя реакция?',
+      emoji: '😔',
+      answers: [
+        { id: 'a1', text: 'Построю что-нибудь, чтобы отвлечься', emoji: '🏠', points: { builderman: 3 } },
+        { id: 'a2', text: 'Посмеюсь и сыграю снова', emoji: '😄', points: { noob: 3 } },
+        { id: 'a3', text: 'Поболтаю с друзьями', emoji: '💭', points: { bacon: 3 } },
+        { id: 'a4', text: 'Проанализирую ошибки', emoji: '📊', points: { guest: 3 } },
+        { id: 'a5', text: 'Буду тренироваться до победы', emoji: '💪', points: { pro: 3 } },
+      ],
+    },
+    {
+      id: 'q7',
+      text: 'Идеальный вечер для тебя?',
+      emoji: '🌙',
+      answers: [
+        { id: 'a1', text: 'Работать над своим проектом', emoji: '💻', points: { builderman: 3 } },
+        { id: 'a2', text: 'Играть во что угодно, главное — весело', emoji: '🎈', points: { noob: 3 } },
+        { id: 'a3', text: 'Провести время с друзьями', emoji: '👨‍👩‍👧‍👦', points: { bacon: 3 } },
+        { id: 'a4', text: 'Спокойно посидеть в одиночестве', emoji: '🌌', points: { guest: 3 } },
+        { id: 'a5', text: 'Турнир или соревнование', emoji: '🏅', points: { pro: 3 } },
+      ],
+    },
+    {
+      id: 'q8',
+      text: 'Какой аватар тебе нравится больше?',
+      emoji: '👤',
+      answers: [
+        { id: 'a1', text: 'Стильный и уникальный', emoji: '🎩', points: { builderman: 3 } },
+        { id: 'a2', text: 'Смешной и яркий', emoji: '🤡', points: { noob: 3 } },
+        { id: 'a3', text: 'Простой и дружелюбный', emoji: '😊', points: { bacon: 3 } },
+        { id: 'a4', text: 'Незаметный, обычный', emoji: '👻', points: { guest: 3 } },
+        { id: 'a5', text: 'Крутой и устрашающий', emoji: '😎', points: { pro: 3 } },
+      ],
+    },
+    {
+      id: 'q9',
+      text: 'Что ты хочешь оставить после себя в игре?',
+      emoji: '🏛️',
+      answers: [
+        { id: 'a1', text: 'Великое творение', emoji: '🏰', points: { builderman: 3 } },
+        { id: 'a2', text: 'Весёлые воспоминания', emoji: '📸', points: { noob: 3 } },
+        { id: 'a3', text: 'Много друзей', emoji: '💕', points: { bacon: 3 } },
+        { id: 'a4', text: 'Ничего, я просто наблюдатель', emoji: '🌫️', points: { guest: 3 } },
+        { id: 'a5', text: 'Рекорды и достижения', emoji: '🏆', points: { pro: 3 } },
+      ],
+    },
+    {
+      id: 'q10',
+      text: 'Твой девиз в играх?',
+      emoji: '📜',
+      answers: [
+        { id: 'a1', text: 'Создавай своё будущее!', emoji: '🔨', points: { builderman: 3 } },
+        { id: 'a2', text: 'Веселись по полной!', emoji: '🎊', points: { noob: 3 } },
+        { id: 'a3', text: 'Друзья — главное!', emoji: '🤗', points: { bacon: 3 } },
+        { id: 'a4', text: 'Наблюдай и учись', emoji: '🦉', points: { guest: 3 } },
+        { id: 'a5', text: 'Только победа!', emoji: '🔥', points: { pro: 3 } },
+      ],
+    },
+  ],
+}
+

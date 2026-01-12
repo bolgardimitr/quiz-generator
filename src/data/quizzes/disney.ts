@@ -1,0 +1,192 @@
+import { Quiz } from '../types'
+
+/**
+ * Квиз "Какая ты диснеевская принцесса?"
+ */
+export const disneyQuiz: Quiz = {
+  id: 'disney',
+  title: 'Какая ты принцесса Disney?',
+  subtitle: 'Узнай какая героиня тебе ближе!',
+  emoji: '👑',
+  coverImage: '👑',
+  backgroundColor: '#5B2C6F',
+  accentColor: '#FFD700',
+  shareHashtag: '#DisneyPrincessQuiz',
+  
+  characters: [
+    {
+      id: 'elsa',
+      name: 'Эльза',
+      description: 'Ты сильная и независимая! Иногда тебе сложно открыться людям, но внутри тебя — невероятная сила и доброе сердце.',
+      traits: ['Сильная', 'Независимая', 'Волшебная', 'Защитница'],
+      emoji: '❄️',
+      image: '❄️',
+      color: '#87CEEB',
+      quote: 'Отпусти и забудь!',
+    },
+    {
+      id: 'rapunzel',
+      name: 'Рапунцель',
+      description: 'Ты любопытная и творческая! Мечтаешь о приключениях и готова исследовать мир с открытым сердцем.',
+      traits: ['Любопытная', 'Творческая', 'Весёлая', 'Мечтательница'],
+      emoji: '🌸',
+      image: '🌸',
+      color: '#DDA0DD',
+      quote: 'Когда же сбудется мечта?',
+    },
+    {
+      id: 'moana',
+      name: 'Моана',
+      description: 'Ты смелая и решительная! Слушаешь своё сердце и не боишься плыть против течения ради своей мечты.',
+      traits: ['Смелая', 'Лидер', 'Упорная', 'Свободолюбивая'],
+      emoji: '🌊',
+      image: '🌊',
+      color: '#20B2AA',
+      quote: 'Я — Моана из Мотунуи!',
+    },
+    {
+      id: 'belle',
+      name: 'Белль',
+      description: 'Ты умная и мечтательная! Любишь книги и видишь красоту там, где другие не замечают.',
+      traits: ['Умная', 'Добрая', 'Мечтательная', 'Храбрая'],
+      emoji: '📚',
+      image: '📚',
+      color: '#FFD700',
+      quote: 'Я хочу приключений!',
+    },
+    {
+      id: 'mulan',
+      name: 'Мулан',
+      description: 'Ты храбрая и решительная! Готова на всё ради семьи и делаешь то, что правильно, даже если страшно.',
+      traits: ['Храбрая', 'Решительная', 'Верная', 'Сильная'],
+      emoji: '⚔️',
+      image: '⚔️',
+      color: '#DC143C',
+      quote: 'Я сражаюсь за семью!',
+    },
+  ],
+
+  questions: [
+    {
+      id: 'q1',
+      text: 'Как ты проводишь свободное время?',
+      emoji: '☀️',
+      answers: [
+        { id: 'a1', text: 'В одиночестве, занимаясь любимым делом', emoji: '❄️', points: { elsa: 3 } },
+        { id: 'a2', text: 'Рисую, пою, творю!', emoji: '🎨', points: { rapunzel: 3 } },
+        { id: 'a3', text: 'Исследую новые места', emoji: '🏝️', points: { moana: 3 } },
+        { id: 'a4', text: 'Читаю книги', emoji: '📖', points: { belle: 3 } },
+        { id: 'a5', text: 'Тренируюсь и становлюсь сильнее', emoji: '🏋️', points: { mulan: 3 } },
+      ],
+    },
+    {
+      id: 'q2',
+      text: 'О чём ты мечтаешь?',
+      emoji: '💭',
+      answers: [
+        { id: 'a1', text: 'О свободе быть собой', emoji: '🦋', points: { elsa: 3 } },
+        { id: 'a2', text: 'Увидеть огоньки в небе', emoji: '✨', points: { rapunzel: 3 } },
+        { id: 'a3', text: 'О путешествиях за горизонт', emoji: '🌅', points: { moana: 3 } },
+        { id: 'a4', text: 'О большом приключении', emoji: '🏰', points: { belle: 3 } },
+        { id: 'a5', text: 'Сделать семью гордой', emoji: '🎖️', points: { mulan: 3 } },
+      ],
+    },
+    {
+      id: 'q3',
+      text: 'Как ты справляешься со страхами?',
+      emoji: '😨',
+      answers: [
+        { id: 'a1', text: 'Принимаю себя такой, какая есть', emoji: '💎', points: { elsa: 3 } },
+        { id: 'a2', text: 'Пою песню и улыбаюсь', emoji: '🎤', points: { rapunzel: 3 } },
+        { id: 'a3', text: 'Смело иду вперёд', emoji: '⛵', points: { moana: 3 } },
+        { id: 'a4', text: 'Ищу понимание и знания', emoji: '🔍', points: { belle: 3 } },
+        { id: 'a5', text: 'Действую, несмотря на страх', emoji: '⚔️', points: { mulan: 3 } },
+      ],
+    },
+    {
+      id: 'q4',
+      text: 'Что для тебя важнее всего?',
+      emoji: '❤️',
+      answers: [
+        { id: 'a1', text: 'Защитить тех, кого люблю', emoji: '🛡️', points: { elsa: 3, mulan: 1 } },
+        { id: 'a2', text: 'Исполнить свою мечту', emoji: '🌟', points: { rapunzel: 3 } },
+        { id: 'a3', text: 'Найти своё призвание', emoji: '🧭', points: { moana: 3 } },
+        { id: 'a4', text: 'Найти настоящую любовь', emoji: '💕', points: { belle: 3 } },
+        { id: 'a5', text: 'Честь и семья', emoji: '👨‍👩‍👧', points: { mulan: 3 } },
+      ],
+    },
+    {
+      id: 'q5',
+      text: 'Какое у тебя любимое время года?',
+      emoji: '🌳',
+      answers: [
+        { id: 'a1', text: 'Зима — снег и волшебство', emoji: '❄️', points: { elsa: 3 } },
+        { id: 'a2', text: 'Весна — всё цветёт!', emoji: '🌷', points: { rapunzel: 3 } },
+        { id: 'a3', text: 'Лето — солнце и море', emoji: '☀️', points: { moana: 3 } },
+        { id: 'a4', text: 'Осень — уютно с книгой', emoji: '🍂', points: { belle: 3 } },
+        { id: 'a5', text: 'Мне нравятся все', emoji: '🌈', points: { mulan: 3 } },
+      ],
+    },
+    {
+      id: 'q6',
+      text: 'Как тебя описывают друзья?',
+      emoji: '👯',
+      answers: [
+        { id: 'a1', text: 'Загадочная и особенная', emoji: '✨', points: { elsa: 3 } },
+        { id: 'a2', text: 'Весёлая и творческая', emoji: '🎭', points: { rapunzel: 3 } },
+        { id: 'a3', text: 'Смелая и настойчивая', emoji: '💪', points: { moana: 3 } },
+        { id: 'a4', text: 'Умная и мечтательная', emoji: '🤓', points: { belle: 3 } },
+        { id: 'a5', text: 'Верная и решительная', emoji: '🎯', points: { mulan: 3 } },
+      ],
+    },
+    {
+      id: 'q7',
+      text: 'Твоя идеальная сцена для песни?',
+      emoji: '🎵',
+      answers: [
+        { id: 'a1', text: 'На вершине ледяной горы', emoji: '🏔️', points: { elsa: 3 } },
+        { id: 'a2', text: 'В своей комнате с мечтами', emoji: '🪟', points: { rapunzel: 3 } },
+        { id: 'a3', text: 'На берегу океана', emoji: '🌊', points: { moana: 3 } },
+        { id: 'a4', text: 'В поле среди цветов', emoji: '🌻', points: { belle: 3 } },
+        { id: 'a5', text: 'Готовясь к важному делу', emoji: '⚔️', points: { mulan: 3 } },
+      ],
+    },
+    {
+      id: 'q8',
+      text: 'Какой питомец тебе ближе?',
+      emoji: '🐾',
+      answers: [
+        { id: 'a1', text: 'Снеговик (необычный друг)', emoji: '⛄', points: { elsa: 3 } },
+        { id: 'a2', text: 'Хамелеон (милый и забавный)', emoji: '🦎', points: { rapunzel: 3 } },
+        { id: 'a3', text: 'Петух или свинка (верные друзья)', emoji: '🐓', points: { moana: 3 } },
+        { id: 'a4', text: 'Конь (благородный)', emoji: '🐴', points: { belle: 3, mulan: 1 } },
+        { id: 'a5', text: 'Дракон (защитник)', emoji: '🐉', points: { mulan: 3 } },
+      ],
+    },
+    {
+      id: 'q9',
+      text: 'Что ты сделаешь если увидишь несправедливость?',
+      emoji: '😠',
+      answers: [
+        { id: 'a1', text: 'Использую свою силу чтобы защитить', emoji: '💨', points: { elsa: 3 } },
+        { id: 'a2', text: 'Попробую договориться', emoji: '🤝', points: { rapunzel: 3 } },
+        { id: 'a3', text: 'Возьму ситуацию в свои руки', emoji: '✊', points: { moana: 3, mulan: 1 } },
+        { id: 'a4', text: 'Попытаюсь понять причину', emoji: '🧐', points: { belle: 3 } },
+        { id: 'a5', text: 'Вступлю в бой!', emoji: '⚔️', points: { mulan: 3 } },
+      ],
+    },
+    {
+      id: 'q10',
+      text: 'Твой девиз?',
+      emoji: '📜',
+      answers: [
+        { id: 'a1', text: 'Будь собой, остальное приложится', emoji: '❄️', points: { elsa: 3 } },
+        { id: 'a2', text: 'Мечты сбываются!', emoji: '🌟', points: { rapunzel: 3 } },
+        { id: 'a3', text: 'Следуй за своим сердцем', emoji: '💙', points: { moana: 3 } },
+        { id: 'a4', text: 'Красота внутри важнее', emoji: '🌹', points: { belle: 3 } },
+        { id: 'a5', text: 'Храбрость — это действовать несмотря на страх', emoji: '🦁', points: { mulan: 3 } },
+      ],
+    },
+  ],
+}
+
