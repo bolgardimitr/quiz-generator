@@ -44,6 +44,26 @@ npm run build
 
 Собранные файлы будут в папке `dist/`.
 
+## 🚀 Деплой на Vercel
+
+Проект настроен для автоматического деплоя на Vercel:
+
+1. Перейдите на [vercel.com](https://vercel.com) и войдите через GitHub
+2. Нажмите "Add New Project"
+3. Выберите репозиторий `bolgardimitr/quiz-generator`
+4. Vercel автоматически определит настройки:
+   - **Framework Preset**: Vite
+   - **Build Command**: `npm run build`
+   - **Output Directory**: `dist`
+   - **Install Command**: `npm install`
+5. Нажмите "Deploy"
+
+После деплоя ваше приложение будет доступно по адресу `https://quiz-generator.vercel.app` (или вашему кастомному домену).
+
+### Автоматический деплой
+
+После настройки каждый push в ветку `main` будет автоматически запускать новый деплой.
+
 ## 📂 Структура проекта
 
 ```
